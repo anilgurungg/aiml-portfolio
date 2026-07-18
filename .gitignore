@@ -1,0 +1,50 @@
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Build and dependency folders
+node_modules/
+dist/
+build/
+out/
+target/
+
+# Java artifacts
+*.class
+*.jar
+*.war
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Archive files created locally
+*.zip
+*.tar
+*.tar.gz
+
+# Optional local notes
+notes/
+scratch/
