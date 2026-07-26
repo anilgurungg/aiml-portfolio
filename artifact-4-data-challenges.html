@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artifact 4 | Addressing Real-World Data Challenges in Machine Learning</title>
+  <meta name="description" content="Artifact 4 for Anil Gurung's professional portfolio: practical responses to missing data, class imbalance, and data drift through a SchoolAI scenario activity.">
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('portfolio-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = savedTheme || (prefersDark ? 'dark' : 'light');
+      } catch (error) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    }());
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="wrapper">
+      <nav aria-label="Main navigation">
+        <div class="brand"><a href="index.html">Anil Gurung | Portfolio</a></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="#overview">Overview</a>
+          <a href="#evidence">Evidence</a>
+          <details class="artifact-menu">
+            <summary>Artifacts</summary>
+            <div class="artifact-menu-list">
+              <a href="artifact-1-ai-ml-timeline.html"><span>Artifact 1</span><small>AI Evolution Timeline</small></a>
+              <a href="artifact-2-ml-vs-dl.html"><span>Artifact 2</span><small>ML vs. Deep Learning</small></a>
+              <a href="artifact-3-schoolai-learning.html"><span>Artifact 3</span><small>SchoolAI Learning Process</small></a>
+              <a class="active" href="artifact-4-data-challenges.html" aria-current="page"><span>Artifact 4</span><small>Real-World Data Challenges</small></a>
+            </div>
+          </details>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <span class="theme-toggle-icon theme-toggle-sun" aria-hidden="true">☀</span>
+            <span class="theme-toggle-icon theme-toggle-moon" aria-hidden="true">☾</span>
+            <span class="theme-toggle-text">Dark</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrapper hero-grid">
+        <div>
+          <span class="eyebrow">Artifact 4</span>
+          <h1>Addressing Real-World Data Challenges in Machine Learning</h1>
+          <p class="lead">A scenario-based case study demonstrating how I would investigate missing data, evaluate an imbalanced fraud model, and respond to data drift after deployment.</p>
+          <div class="pill-row" aria-label="Artifact topics">
+            <span class="pill">Missing Data</span>
+            <span class="pill">Class Imbalance</span>
+            <span class="pill">Data Drift</span>
+            <span class="pill">Model Monitoring</span>
+          </div>
+          <div class="btn-row">
+            <a class="btn primary" href="#evidence">View Selected Evidence</a>
+          </div>
+        </div>
+        <aside class="card value-card artifact-visual-card">
+          <img class="artifact-hero-illustration" src="assets/data-challenges/illustrations/hero-data-pipeline.svg" alt="Illustration of a machine-learning pipeline from data to analysis and monitoring">
+          <span class="badge">Artifact-Specific Value Proposition</span>
+          <p>This artifact demonstrates my ability to connect machine-learning concepts with practical decisions about data quality, model evaluation, business risk, and production monitoring.</p>
+          <p class="small">The focus is not only on building a model, but also on determining whether its inputs and outputs remain trustworthy.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="overview">
+      <div class="wrapper">
+        <div class="section-head">
+          <h2>Artifact Overview</h2>
+          <p class="lead">The artifact presents selected evidence from an AIML-500 SchoolAI activity in which three scenarios increased in complexity.</p>
+        </div>
+
+        <div class="overview-grid">
+          <article class="summary-card">
+            <span class="summary-icon" aria-hidden="true">1</span>
+            <h3>Missing Data</h3>
+            <p>Investigate the cause before deleting or imputing values.</p>
+          </article>
+          <article class="summary-card">
+            <span class="summary-icon" aria-hidden="true">2</span>
+            <h3>Imbalanced Data</h3>
+            <p>Use metrics and training strategies appropriate for rare events.</p>
+          </article>
+          <article class="summary-card">
+            <span class="summary-icon" aria-hidden="true">3</span>
+            <h3>Data Drift</h3>
+            <p>Monitor changing patterns and retrain through controlled triggers.</p>
+          </article>
+        </div>
+
+        <div class="scenario-roadmap top-gap" aria-label="Scenario overview">
+          <a class="scenario-roadmap-card" href="#scenario-1">
+            <span class="scenario-number">01</span>
+            <span class="scenario-roadmap-copy">
+              <small>Data Quality</small>
+              <strong>Missing Login Dates</strong>
+              <span>Investigate first, then preserve the signal.</span>
+            </span>
+            <span class="scenario-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="scenario-roadmap-card" href="#scenario-2">
+            <span class="scenario-number">02</span>
+            <span class="scenario-roadmap-copy">
+              <small>Model Evaluation</small>
+              <strong>Imbalanced Fraud Data</strong>
+              <span>Replace misleading accuracy with useful metrics.</span>
+            </span>
+            <span class="scenario-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="scenario-roadmap-card" href="#scenario-3">
+            <span class="scenario-number">03</span>
+            <span class="scenario-roadmap-copy">
+              <small>Production Reliability</small>
+              <strong>Housing-Market Drift</strong>
+              <span>Monitor change and retrain with control.</span>
+            </span>
+            <span class="scenario-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="template-grid top-gap">
+          <article class="card">
+            <h3>Objective</h3>
+            <p>The objective was to apply foundational machine-learning concepts to realistic data problems and explain how each decision could affect model reliability, fairness, and business outcomes.</p>
+            <h3>Process</h3>
+            <p>I worked through each scenario by identifying the root problem, considering alternative responses, explaining trade-offs, and refining my approach through follow-up questions and feedback.</p>
+          </article>
+          <article class="card">
+            <h3>Tools Used</h3>
+            <p>SchoolAI, AIML-500 course concepts, model-evaluation methods, data-preprocessing strategies, and HTML/CSS for professional portfolio presentation.</p>
+            <h3>Professional Relevance</h3>
+            <p>Reliable AI/ML systems require disciplined data investigation, meaningful evaluation metrics, and monitoring after deployment. These practices are especially important when model outputs influence operational or customer-facing decisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="insight-strip" aria-label="Artifact highlights">
+      <div class="wrapper insight-grid">
+        <div><strong>3</strong><span>Real-world scenarios</span></div>
+        <div><strong>4</strong><span>Selected evidence images</span></div>
+        <div><strong>1</strong><span>Repeatable decision framework</span></div>
+        <div><strong>End-to-end</strong><span>From data quality to monitoring</span></div>
+      </div>
+    </section>
+
+    <section id="evidence" class="section-alt">
+      <div class="wrapper">
+        <div class="section-head evidence-heading">
+          <div>
+            <span class="eyebrow">Selected Evidence</span>
+            <h2>Three Scenarios, Three Practical Responses</h2>
+          </div>
+          <p class="lead">Each scenario is organized as a compact case study: the challenge, my response, and the key takeaway. Click any screenshot to open it at full resolution.</p>
+        </div>
+
+        <article class="activity-context-card">
+          <div class="activity-context-copy">
+            <span class="challenge-label">Activity Context</span>
+            <h3>A progressive data-challenge exercise</h3>
+            <p>The SchoolAI coach presented three increasingly complex machine-learning situations and asked me to explain not only what I would do, but why.</p>
+            <div class="solution-tags"><span>Root-cause analysis</span><span>Trade-off reasoning</span><span>Production thinking</span></div>
+          </div>
+          <a class="context-image-link" href="assets/data-challenges/activity-introduction.png" target="_blank" rel="noopener">
+            <img src="assets/data-challenges/activity-introduction.png" alt="SchoolAI Data Challenge Scenario Coach introduction and the start of Scenario 1">
+          </a>
+        </article>
+
+        <article id="scenario-1" class="scenario-case">
+          <div class="scenario-case-copy">
+            <div class="scenario-kicker"><span>01</span><small>Missing Data</small></div>
+            <h3>Do not delete the problem before understanding it</h3>
+            <p class="scenario-summary">Thirty percent of the customer records had no last-login date. Instead of dropping those rows, I treated the missingness as a possible behavioral signal.</p>
+            <img class="scenario-illustration" src="assets/data-challenges/illustrations/missing-data.svg" alt="Illustration of missing table values being investigated and transformed into useful features">
+            <div class="case-points">
+              <div><strong>Investigate</strong><span>Compare activity logs, source systems, dates, platforms, and business definitions.</span></div>
+              <div><strong>Transform</strong><span>Convert the date into <code>days_since_login</code>.</span></div>
+              <div><strong>Preserve</strong><span>Add a <code>never_logged_in</code> flag so the model can distinguish true inactivity.</span></div>
+            </div>
+            <p class="case-takeaway"><strong>Key takeaway:</strong> Missing data can carry information; the cause determines the correct treatment.</p>
+          </div>
+          <figure class="scenario-screenshot">
+            <a href="assets/data-challenges/missing-data-feature-engineering.png" target="_blank" rel="noopener">
+              <img src="assets/data-challenges/missing-data-feature-engineering.png" alt="Conversation showing investigation of missing login dates and creation of days-since-login and never-logged-in features">
+            </a>
+            <figcaption>Scenario 1 evidence: root-cause checks and feature engineering.</figcaption>
+          </figure>
+        </article>
+
+        <article id="scenario-2" class="scenario-case scenario-case-reverse">
+          <div class="scenario-case-copy">
+            <div class="scenario-kicker"><span>02</span><small>Class Imbalance</small></div>
+            <h3>High accuracy can still mean a failed model</h3>
+            <p class="scenario-summary">A fraud model achieved 99.9% accuracy by predicting nearly every transaction as legitimate. The rare fraud class was being missed.</p>
+            <img class="scenario-illustration" src="assets/data-challenges/illustrations/imbalanced-data.svg" alt="Illustration showing a large majority class, a small fraud class, and more useful evaluation metrics">
+            <div class="case-points">
+              <div><strong>Measure correctly</strong><span>Use recall, precision, F1-score, and the confusion matrix.</span></div>
+              <div><strong>Train carefully</strong><span>Apply class weights or resampling only within the training data.</span></div>
+              <div><strong>Tune for cost</strong><span>Adjust the decision threshold using the business cost of missed fraud and false alerts.</span></div>
+            </div>
+            <p class="case-takeaway"><strong>Key takeaway:</strong> Evaluation metrics must match the real objective, especially for rare events.</p>
+          </div>
+          <figure class="scenario-screenshot">
+            <a href="assets/data-challenges/imbalanced-fraud-data.png" target="_blank" rel="noopener">
+              <img src="assets/data-challenges/imbalanced-fraud-data.png" alt="Conversation explaining metrics, class weights, resampling, threshold tuning, and SMOTE risks for fraud detection">
+            </a>
+            <figcaption>Scenario 2 evidence: better metrics, cost-aware tuning, and validation on untouched data.</figcaption>
+          </figure>
+        </article>
+
+        <article id="scenario-3" class="scenario-case">
+          <div class="scenario-case-copy">
+            <div class="scenario-kicker"><span>03</span><small>Data Drift</small></div>
+            <h3>A deployed model is not a finished model</h3>
+            <p class="scenario-summary">Six months after launch, a housing-price model became less accurate because suburban and urban market behavior had changed.</p>
+            <img class="scenario-illustration" src="assets/data-challenges/illustrations/data-drift.svg" alt="Illustration of model performance changing over time and triggering monitoring and retraining">
+            <div class="case-points">
+              <div><strong>Monitor</strong><span>Track prediction error and feature distributions by property type and location.</span></div>
+              <div><strong>Trigger</strong><span>Retrain on a schedule and when performance or data distributions cross defined limits.</span></div>
+              <div><strong>Validate</strong><span>Test the updated model on recent unseen data before replacing the current version.</span></div>
+            </div>
+            <p class="case-takeaway"><strong>Key takeaway:</strong> Monitoring and controlled retraining are part of the ML lifecycle.</p>
+          </div>
+          <figure class="scenario-screenshot">
+            <a href="assets/data-challenges/data-drift-monitoring.png" target="_blank" rel="noopener">
+              <img src="assets/data-challenges/data-drift-monitoring.png" alt="Housing-price data-drift scenario and response describing monitoring and controlled retraining">
+            </a>
+            <figcaption>Scenario 3 evidence: segment-level monitoring, drift triggers, and model comparison.</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section id="decisions">
+      <div class="wrapper">
+        <div class="section-head">
+          <h2>Decision Framework</h2>
+          <p class="lead">The scenarios reinforced a repeatable approach for handling data problems before they become model failures.</p>
+        </div>
+        <div class="process-flow process-flow-three" role="img" aria-label="Investigate the data problem, choose a response using appropriate metrics and trade-offs, then validate and monitor the result.">
+          <div class="process-step"><span class="step-number">1</span><strong>Investigate</strong><small>Determine whether the issue comes from user behavior, source-system errors, integration problems, or changing real-world conditions.</small></div>
+          <div class="process-arrow" aria-hidden="true">→</div>
+          <div class="process-step"><span class="step-number">2</span><strong>Respond</strong><small>Select transformations, metrics, sampling methods, thresholds, or retraining strategies based on the specific problem and business cost.</small></div>
+          <div class="process-arrow" aria-hidden="true">→</div>
+          <div class="process-step"><span class="step-number">3</span><strong>Validate and Monitor</strong><small>Test on untouched data, compare alternatives, review subgroup performance, and continue monitoring after deployment.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="relevance">
+      <div class="wrapper">
+        <article class="card relevance-card">
+          <div>
+            <span class="eyebrow">Professional Value</span>
+            <h2>Value Demonstrated</h2>
+            <p>This artifact shows that I can reason about machine-learning systems beyond initial model training. I can identify data-quality risks, select evaluation methods that match the problem, explain trade-offs clearly, and consider how deployed models should be monitored and updated over time.</p>
+          </div>
+          <div class="btn-row artifact-page-actions" aria-label="Artifact navigation">
+            <a class="btn secondary" href="artifact-3-schoolai-learning.html">← Previous: Artifact 3</a>
+            <a class="btn primary" href="index.html#artifacts">Back to All Artifacts</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <p>Professional Portfolio | Anil Gurung | Artifact 4</p>
+    </div>
+  </footer>
+  <script src="assets/theme.js" defer></script>
+</body>
+</html>

@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Anil Gurung | AIML Professional Portfolio</title>
   <meta name="description" content="Professional portfolio for Anil Gurung featuring AIML coursework artifacts, bio, and value proposition.">
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('portfolio-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = savedTheme || (prefersDark ? 'dark' : 'light');
+      } catch (error) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    }());
+  </script>
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -22,8 +33,14 @@
               <a href="artifact-1-ai-ml-timeline.html"><span>Artifact 1</span><small>AI Evolution Timeline</small></a>
               <a href="artifact-2-ml-vs-dl.html"><span>Artifact 2</span><small>ML vs. Deep Learning</small></a>
               <a href="artifact-3-schoolai-learning.html"><span>Artifact 3</span><small>SchoolAI Learning Process</small></a>
+              <a href="artifact-4-data-challenges.html"><span>Artifact 4</span><small>Real-World Data Challenges</small></a>
             </div>
           </details>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <span class="theme-toggle-icon theme-toggle-sun" aria-hidden="true">☀</span>
+            <span class="theme-toggle-icon theme-toggle-moon" aria-hidden="true">☾</span>
+            <span class="theme-toggle-text">Dark</span>
+          </button>
         </div>
       </nav>
     </div>
@@ -70,7 +87,7 @@
       <div class="wrapper">
         <div class="section-head">
           <h2>Course Artifacts</h2>
-          <p class="lead">The artifacts below demonstrate complementary skills: historical AI research and visual communication, technical comparison of machine-learning approaches, and interactive reasoning about model training, evaluation, and overfitting.</p>
+          <p class="lead">The artifacts below demonstrate complementary skills: historical AI research and visual communication, technical comparison of machine-learning approaches, interactive reasoning about model training, and practical responses to real-world data challenges.</p>
         </div>
 
         <article class="card artifact-card">
@@ -90,7 +107,7 @@
 
         <article class="card artifact-card top-gap">
           <div class="artifact-visual">
-            <div class="card" style="box-shadow:none; background:linear-gradient(135deg,#eef4ff,#ffffff);">
+            <div class="card decision-framework-panel">
               <span class="badge">Comparative Analysis</span>
               <h3>Traditional Machine Learning</h3>
               <p class="small">Structured data • explainable features • efficient training</p>
@@ -127,6 +144,22 @@
             </div>
           </div>
         </article>
+
+        <article class="card artifact-card top-gap">
+          <div class="artifact-visual artifact-4-preview" aria-label="Real-world machine-learning data challenges preview">
+            <div class="challenge-mini"><span>Missing Data</span><span>Class Imbalance</span><span>Data Drift</span></div>
+            <img class="artifact-thumb" src="assets/data-challenges/data-drift-monitoring.png" alt="Excerpt from the SchoolAI data-drift scenario and monitoring response">
+          </div>
+          <div>
+            <span class="badge">Artifact 4</span>
+            <h2>Addressing Real-World Data Challenges in Machine Learning</h2>
+            <p>This artifact presents practical responses to missing values, an imbalanced fraud dataset, and data drift in a deployed housing-price model.</p>
+            <p>It demonstrates root-cause analysis, feature engineering, metric selection, model-risk awareness, and production monitoring.</p>
+            <div class="btn-row">
+              <a class="btn primary" href="artifact-4-data-challenges.html">View Full Artifact</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
   </main>
@@ -136,5 +169,6 @@
       <p>Professional Portfolio | Anil Gurung | AIML Coursework Artifacts</p>
     </div>
   </footer>
+  <script src="assets/theme.js" defer></script>
 </body>
 </html>

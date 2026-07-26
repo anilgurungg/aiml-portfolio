@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Artifact 3 | Understanding the Machine-Learning Training Process</title>
   <meta name="description" content="Artifact 3 for Anil Gurung's professional portfolio: an interactive SchoolAI exploration of model training, validation, testing, algorithm selection, and overfitting.">
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('portfolio-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = savedTheme || (prefersDark ? 'dark' : 'light');
+      } catch (error) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    }());
+  </script>
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -24,8 +35,14 @@
               <a href="artifact-1-ai-ml-timeline.html"><span>Artifact 1</span><small>AI Evolution Timeline</small></a>
               <a href="artifact-2-ml-vs-dl.html"><span>Artifact 2</span><small>ML vs. Deep Learning</small></a>
               <a class="active" href="artifact-3-schoolai-learning.html" aria-current="page"><span>Artifact 3</span><small>SchoolAI Learning Process</small></a>
+              <a href="artifact-4-data-challenges.html"><span>Artifact 4</span><small>Real-World Data Challenges</small></a>
             </div>
           </details>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <span class="theme-toggle-icon theme-toggle-sun" aria-hidden="true">☀</span>
+            <span class="theme-toggle-icon theme-toggle-moon" aria-hidden="true">☾</span>
+            <span class="theme-toggle-text">Dark</span>
+          </button>
         </div>
       </nav>
     </div>
@@ -172,5 +189,6 @@
       <p>Professional Portfolio | Anil Gurung | Artifact 3</p>
     </div>
   </footer>
+  <script src="assets/theme.js" defer></script>
 </body>
 </html>
