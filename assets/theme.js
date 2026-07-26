@@ -42,6 +42,19 @@
     });
   }
 
+
+  var artifactMenus = Array.prototype.slice.call(document.querySelectorAll("details.artifact-menu"));
+
+  if (artifactMenus.length) {
+    document.addEventListener("click", function (event) {
+      artifactMenus.forEach(function (menu) {
+        if (menu.open && !menu.contains(event.target)) {
+          menu.open = false;
+        }
+      });
+    });
+  }
+
   if (mediaQuery) {
     var followSystemTheme = function (event) {
       try {
