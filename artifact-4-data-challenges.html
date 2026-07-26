@@ -65,7 +65,6 @@
           </div>
         </div>
         <aside class="card value-card artifact-visual-card">
-          <img class="artifact-hero-illustration" src="assets/data-challenges/illustrations/hero-data-pipeline.svg" alt="Illustration of a machine-learning pipeline from data to analysis and monitoring">
           <span class="badge">Artifact-Specific Value Proposition</span>
           <p>This artifact demonstrates my ability to connect machine-learning concepts with practical decisions about data quality, model evaluation, business risk, and production monitoring.</p>
           <p class="small">The focus is not only on building a model, but also on determining whether its inputs and outputs remain trustworthy.</p>
@@ -161,19 +160,22 @@
             <span class="eyebrow">Selected Evidence</span>
             <h2>Three Scenarios, Three Practical Responses</h2>
           </div>
-          <p class="lead">Each scenario is organized as a compact case study: the challenge, my response, and the key takeaway. Click any screenshot to open it at full resolution.</p>
+          <p class="lead">Each scenario is presented with one focused screenshot, a short explanation, and the practical decision that mattered most. Click any screenshot to open it at full resolution.</p>
         </div>
 
         <article class="activity-context-card">
           <div class="activity-context-copy">
             <span class="challenge-label">Activity Context</span>
             <h3>A progressive data-challenge exercise</h3>
-            <p>The SchoolAI coach presented three increasingly complex machine-learning situations and asked me to explain not only what I would do, but why.</p>
+            <p>The SchoolAI coach introduced three increasingly complex machine-learning situations and asked me to explain both the decision and the reasoning behind it.</p>
             <div class="solution-tags"><span>Root-cause analysis</span><span>Trade-off reasoning</span><span>Production thinking</span></div>
           </div>
-          <a class="context-image-link" href="assets/data-challenges/activity-introduction.png" target="_blank" rel="noopener">
-            <img src="assets/data-challenges/activity-introduction.png" alt="SchoolAI Data Challenge Scenario Coach introduction and the start of Scenario 1">
-          </a>
+          <figure class="activity-context-figure">
+            <a class="context-image-link" href="assets/data-challenges/activity-introduction.png" target="_blank" rel="noopener">
+              <img src="assets/data-challenges/activity-introduction.png" alt="SchoolAI Data Challenge Scenario Coach introduction and the start of Scenario 1">
+            </a>
+            <figcaption>The activity introduced three scenarios that progressed from data quality to production monitoring.</figcaption>
+          </figure>
         </article>
 
         <article id="scenario-1" class="scenario-case">
@@ -181,41 +183,51 @@
             <div class="scenario-kicker"><span>01</span><small>Missing Data</small></div>
             <h3>Do not delete the problem before understanding it</h3>
             <p class="scenario-summary">Thirty percent of the customer records had no last-login date. Instead of dropping those rows, I treated the missingness as a possible behavioral signal.</p>
-            <img class="scenario-illustration" src="assets/data-challenges/illustrations/missing-data.svg" alt="Illustration of missing table values being investigated and transformed into useful features">
-            <div class="case-points">
+            <figure class="scenario-screenshot">
+                        <a href="assets/data-challenges/missing-data-feature-engineering.png" target="_blank" rel="noopener">
+                          <img src="assets/data-challenges/missing-data-feature-engineering.png" alt="Conversation showing investigation of missing login dates and creation of days-since-login and never-logged-in features">
+                        </a>
+                        <figcaption>Scenario 1 evidence: root-cause checks and feature engineering.</figcaption>
+                      </figure>
+            <div class="scenario-visual-row">
+              <figure class="scenario-side-illustration">
+                <img src="assets/data-challenges/illustrations/missing-data.svg" alt="Illustration showing missing values being investigated before feature engineering">
+              </figure>
+              <div class="case-points">
               <div><strong>Investigate</strong><span>Compare activity logs, source systems, dates, platforms, and business definitions.</span></div>
               <div><strong>Transform</strong><span>Convert the date into <code>days_since_login</code>.</span></div>
               <div><strong>Preserve</strong><span>Add a <code>never_logged_in</code> flag so the model can distinguish true inactivity.</span></div>
             </div>
+            </div>
             <p class="case-takeaway"><strong>Key takeaway:</strong> Missing data can carry information; the cause determines the correct treatment.</p>
           </div>
-          <figure class="scenario-screenshot">
-            <a href="assets/data-challenges/missing-data-feature-engineering.png" target="_blank" rel="noopener">
-              <img src="assets/data-challenges/missing-data-feature-engineering.png" alt="Conversation showing investigation of missing login dates and creation of days-since-login and never-logged-in features">
-            </a>
-            <figcaption>Scenario 1 evidence: root-cause checks and feature engineering.</figcaption>
-          </figure>
+          
         </article>
 
-        <article id="scenario-2" class="scenario-case scenario-case-reverse">
+        <article id="scenario-2" class="scenario-case">
           <div class="scenario-case-copy">
             <div class="scenario-kicker"><span>02</span><small>Class Imbalance</small></div>
             <h3>High accuracy can still mean a failed model</h3>
             <p class="scenario-summary">A fraud model achieved 99.9% accuracy by predicting nearly every transaction as legitimate. The rare fraud class was being missed.</p>
-            <img class="scenario-illustration" src="assets/data-challenges/illustrations/imbalanced-data.svg" alt="Illustration showing a large majority class, a small fraud class, and more useful evaluation metrics">
-            <div class="case-points">
+            <figure class="scenario-screenshot">
+                        <a href="assets/data-challenges/imbalanced-fraud-data.png" target="_blank" rel="noopener">
+                          <img src="assets/data-challenges/imbalanced-fraud-data.png" alt="Conversation explaining metrics, class weights, resampling, threshold tuning, and SMOTE risks for fraud detection">
+                        </a>
+                        <figcaption>Scenario 2 evidence: better metrics, cost-aware tuning, and validation on untouched data.</figcaption>
+                      </figure>
+            <div class="scenario-visual-row">
+              <figure class="scenario-side-illustration">
+                <img src="assets/data-challenges/illustrations/imbalanced-data.svg" alt="Illustration showing a highly imbalanced dataset with a rare minority class">
+              </figure>
+              <div class="case-points">
               <div><strong>Measure correctly</strong><span>Use recall, precision, F1-score, and the confusion matrix.</span></div>
               <div><strong>Train carefully</strong><span>Apply class weights or resampling only within the training data.</span></div>
               <div><strong>Tune for cost</strong><span>Adjust the decision threshold using the business cost of missed fraud and false alerts.</span></div>
             </div>
+            </div>
             <p class="case-takeaway"><strong>Key takeaway:</strong> Evaluation metrics must match the real objective, especially for rare events.</p>
           </div>
-          <figure class="scenario-screenshot">
-            <a href="assets/data-challenges/imbalanced-fraud-data.png" target="_blank" rel="noopener">
-              <img src="assets/data-challenges/imbalanced-fraud-data.png" alt="Conversation explaining metrics, class weights, resampling, threshold tuning, and SMOTE risks for fraud detection">
-            </a>
-            <figcaption>Scenario 2 evidence: better metrics, cost-aware tuning, and validation on untouched data.</figcaption>
-          </figure>
+          
         </article>
 
         <article id="scenario-3" class="scenario-case">
@@ -223,20 +235,20 @@
             <div class="scenario-kicker"><span>03</span><small>Data Drift</small></div>
             <h3>A deployed model is not a finished model</h3>
             <p class="scenario-summary">Six months after launch, a housing-price model became less accurate because suburban and urban market behavior had changed.</p>
-            <img class="scenario-illustration" src="assets/data-challenges/illustrations/data-drift.svg" alt="Illustration of model performance changing over time and triggering monitoring and retraining">
-            <div class="case-points">
+            <figure class="scenario-screenshot">
+                        <a href="assets/data-challenges/data-drift-monitoring.png" target="_blank" rel="noopener">
+                          <img src="assets/data-challenges/data-drift-monitoring.png" alt="Housing-price data-drift scenario and response describing monitoring and controlled retraining">
+                        </a>
+                        <figcaption>Scenario 3 evidence: segment-level monitoring, drift triggers, and model comparison.</figcaption>
+                      </figure>
+            <div class="scenario-actions-only"><div class="case-points">
               <div><strong>Monitor</strong><span>Track prediction error and feature distributions by property type and location.</span></div>
               <div><strong>Trigger</strong><span>Retrain on a schedule and when performance or data distributions cross defined limits.</span></div>
               <div><strong>Validate</strong><span>Test the updated model on recent unseen data before replacing the current version.</span></div>
-            </div>
+            </div></div>
             <p class="case-takeaway"><strong>Key takeaway:</strong> Monitoring and controlled retraining are part of the ML lifecycle.</p>
           </div>
-          <figure class="scenario-screenshot">
-            <a href="assets/data-challenges/data-drift-monitoring.png" target="_blank" rel="noopener">
-              <img src="assets/data-challenges/data-drift-monitoring.png" alt="Housing-price data-drift scenario and response describing monitoring and controlled retraining">
-            </a>
-            <figcaption>Scenario 3 evidence: segment-level monitoring, drift triggers, and model comparison.</figcaption>
-          </figure>
+          
         </article>
       </div>
     </section>

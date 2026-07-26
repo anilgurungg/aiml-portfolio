@@ -1,1 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" role="img" aria-labelledby="t d"><title id="t">Missing data illustration</title><desc id="d">A table with missing cells being investigated and converted into useful features.</desc><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4f8df7"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs><rect x="16" y="18" width="488" height="244" rx="28" fill="#f7faff" stroke="#cddbf4"/><rect x="52" y="54" width="238" height="168" rx="16" fill="#fff" stroke="#d6e0f1"/><path d="M52 96h238M52 138h238M52 180h238M130 54v168M210 54v168" stroke="#dce5f3" stroke-width="3"/><g fill="#8bb2f6"><rect x="72" y="69" width="38" height="12" rx="6"/><rect x="150" y="69" width="40" height="12" rx="6"/><rect x="228" y="69" width="42" height="12" rx="6"/></g><g fill="#c8d9f5"><rect x="70" y="111" width="42" height="12" rx="6"/><rect x="149" y="111" width="42" height="12" rx="6"/><rect x="70" y="153" width="42" height="12" rx="6"/><rect x="228" y="153" width="42" height="12" rx="6"/><rect x="149" y="195" width="42" height="12" rx="6"/><rect x="228" y="195" width="42" height="12" rx="6"/></g><g fill="#fff" stroke="#ef7d7d" stroke-width="3"><rect x="226" y="106" width="46" height="22" rx="7"/><rect x="146" y="148" width="48" height="22" rx="7"/><rect x="67" y="190" width="48" height="22" rx="7"/></g><g stroke="#ef7d7d" stroke-width="3" stroke-linecap="round"><path d="M238 112l22 10M260 112l-22 10M158 154l24 10M182 154l-24 10M79 196l24 10M103 196l-24 10"/></g><circle cx="355" cy="115" r="49" fill="none" stroke="url(#g)" stroke-width="16"/><path d="M391 151l43 43" stroke="url(#g)" stroke-width="18" stroke-linecap="round"/><rect x="330" y="188" width="124" height="32" rx="16" fill="#e5f2ff"/><circle cx="350" cy="204" r="7" fill="#14b8a6"/><path d="M366 204h66" stroke="#4f8df7" stroke-width="7" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" role="img" aria-labelledby="title desc">
+  <title id="title">Missing data investigation</title>
+  <desc id="desc">A data table with missing values is examined and converted into useful features.</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5B8DEF"/><stop offset="1" stop-color="#24B7A5"/></linearGradient></defs>
+  <rect x="34" y="38" width="300" height="224" rx="24" fill="#F8FAFF" stroke="#CBD8EF" stroke-width="2"/>
+  <rect x="34" y="38" width="300" height="52" rx="24" fill="#EAF1FC"/>
+  <path d="M34 90h300M34 142h300M34 194h300M134 38v224M234 38v224" stroke="#D3DFF1" stroke-width="3"/>
+  <g fill="#89AAE5">
+    <rect x="61" y="58" width="46" height="11" rx="6"/><rect x="160" y="58" width="46" height="11" rx="6"/><rect x="260" y="58" width="46" height="11" rx="6"/>
+  </g>
+  <g fill="#C8D8F1">
+    <rect x="58" y="109" width="52" height="11" rx="6"/><rect x="158" y="109" width="52" height="11" rx="6"/>
+    <rect x="58" y="161" width="52" height="11" rx="6"/><rect x="258" y="161" width="52" height="11" rx="6"/>
+    <rect x="158" y="213" width="52" height="11" rx="6"/><rect x="258" y="213" width="52" height="11" rx="6"/>
+  </g>
+  <g fill="#FFF" stroke="#EF7A88" stroke-width="3">
+    <rect x="252" y="100" width="64" height="28" rx="8"/><rect x="152" y="152" width="64" height="28" rx="8"/><rect x="52" y="204" width="64" height="28" rx="8"/>
+  </g>
+  <g stroke="#EF7A88" stroke-width="4" stroke-linecap="round"><path d="m267 108 34 12M301 108l-34 12M167 160l34 12M201 160l-34 12M67 212l34 12M101 212l-34 12"/></g>
+
+  <path d="M362 150h62" stroke="#AEC3E7" stroke-width="8" stroke-linecap="round"/>
+  <path d="m405 133 19 17-19 17" fill="none" stroke="#8EAADE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(444 54)">
+    <circle cx="55" cy="55" r="48" fill="#EEF3FF" stroke="#7B61E8" stroke-width="5"/>
+    <circle cx="48" cy="49" r="21" fill="none" stroke="#5B8DEF" stroke-width="7"/>
+    <path d="m64 65 24 24" stroke="#5B8DEF" stroke-width="8" stroke-linecap="round"/>
+    <rect x="4" y="132" width="102" height="56" rx="18" fill="#EAF6F4" stroke="#45B7A8" stroke-width="4"/>
+    <path d="M27 160h52" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="18" cy="160" r="7" fill="#24B7A5"/>
+    <rect x="17" y="206" width="76" height="40" rx="14" fill="#F1EEFF" stroke="#8B75E7" stroke-width="4"/>
+    <path d="M33 226h44" stroke="#7B61E8" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>
