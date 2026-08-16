@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artifact 5 | Credit Card Fraud Detection System Analysis & Redesign</title>
+  <meta name="description" content="Artifact 5 for Anil Gurung's AIML professional portfolio: a group analysis and responsible redesign of a real-time credit card fraud detection system.">
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('portfolio-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = savedTheme || (prefersDark ? 'dark' : 'light');
+      } catch (error) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    }());
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="wrapper">
+      <nav aria-label="Main navigation">
+        <div class="brand"><a href="index.html">Anil Gurung | Portfolio</a></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="#overview">Overview</a>
+          <a href="#evidence">Evidence</a>
+          <details class="artifact-menu">
+            <summary>Artifacts</summary>
+            <div class="artifact-menu-list">
+              <a href="artifact-1-ai-ml-timeline.html"><span>Artifact 1</span><small>AI Evolution Timeline</small></a>
+              <a href="artifact-2-ml-vs-dl.html"><span>Artifact 2</span><small>ML vs. Deep Learning</small></a>
+              <a href="artifact-3-schoolai-learning.html"><span>Artifact 3</span><small>SchoolAI Learning Process</small></a>
+              <a href="artifact-4-data-challenges.html"><span>Artifact 4</span><small>Real-World Data Challenges</small></a>
+              <a class="active" href="artifact-5-fraud-detection-redesign.html" aria-current="page"><span>Artifact 5</span><small>Fraud Detection Redesign</small></a>
+            </div>
+          </details>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <span class="theme-toggle-icon theme-toggle-sun" aria-hidden="true">☀</span>
+            <span class="theme-toggle-icon theme-toggle-moon" aria-hidden="true">☾</span>
+            <span class="theme-toggle-text">Dark</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrapper hero-grid">
+        <div>
+          <span class="eyebrow">Artifact 5 · Residency Group Project</span>
+          <h1>Credit Card Fraud Detection: End-to-End ML System Analysis & Redesign</h1>
+          <p class="lead">A group project analyzing a real-time credit card fraud detection engine and redesigning the system around fairness, explainability, human review, and continuous monitoring.</p>
+          <div class="pill-row" aria-label="Artifact topics">
+            <span class="pill">Fraud Detection</span>
+            <span class="pill">Responsible AI</span>
+            <span class="pill">Human-in-the-Loop</span>
+            <span class="pill">Model Monitoring</span>
+          </div>
+          <div class="btn-row">
+            <a class="btn primary" href="#evidence">View Project Highlights</a>
+          </div>
+        </div>
+        <aside class="card value-card artifact-visual-card">
+          <span class="badge">Artifact-Specific Value Proposition</span>
+          <p>This artifact demonstrates my ability to evaluate an ML system as a complete operational process rather than only as a predictive model.</p>
+          <p class="small">The project connects model performance with fairness, explainability, customer impact, latency, human oversight, and post-deployment governance.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="overview">
+      <div class="wrapper">
+        <div class="section-head">
+          <h2>Artifact Overview</h2>
+          <p class="lead">Completed as a residency group project for AIML-500, this artifact examines the lifecycle of a real-time fraud detection system from transaction scoring through monitoring and retraining.</p>
+        </div>
+
+        <div class="overview-grid">
+          <article class="summary-card">
+            <span class="summary-icon" aria-hidden="true">1</span>
+            <h3>Analyze the System</h3>
+            <p>Define the objective, stakeholders, operating constraints, and measures of success.</p>
+          </article>
+          <article class="summary-card">
+            <span class="summary-icon" aria-hidden="true">2</span>
+            <h3>Identify Risks</h3>
+            <p>Evaluate proxy discrimination, feedback-loop bias, delayed labels, and thin-file penalties.</p>
+          </article>
+          <article class="summary-card">
+            <span class="summary-icon" aria-hidden="true">3</span>
+            <h3>Redesign Responsibly</h3>
+            <p>Combine ensemble decisioning, human review, explainability, fairness checks, and monitoring.</p>
+          </article>
+        </div>
+
+        <div class="template-grid top-gap">
+          <article class="card">
+            <h3>Objective</h3>
+            <p>The project objective was to analyze a real-time credit card fraud detection system end to end and propose a redesign that balances fraud detection effectiveness with customer friction, speed, fairness, and regulatory considerations.</p>
+            <h3>Process</h3>
+            <p>Our group identified the system's major operational constraints, examined key ethical and data risks, and proposed a governed workflow that includes model scoring, human review, drift detection, alerts, and retraining.</p>
+          </article>
+          <article class="card">
+            <h3>Tools & Concepts Used</h3>
+            <p>AIML-500 course concepts, ensemble modeling, anomaly detection, rules-based decisioning, SHAP-style explainability, fairness auditing, drift monitoring, and human-in-the-loop review.</p>
+            <h3>Professional Relevance</h3>
+            <p>Fraud detection is a high-impact ML use case where technical performance must be considered together with latency, false positives, customer experience, fairness, explainability, and ongoing governance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="insight-strip" aria-label="Artifact highlights">
+      <div class="wrapper insight-grid">
+        <div><strong>&lt; 1%</strong><span>Fraud rate challenge</span></div>
+        <div><strong>&lt; 200ms</strong><span>Authorization window</span></div>
+        <div><strong>5</strong><span>Key redesign improvements</span></div>
+        <div><strong>Continuous</strong><span>Monitoring and retraining loop</span></div>
+      </div>
+    </section>
+
+    <section id="evidence" class="section-alt">
+      <div class="wrapper">
+        <div class="section-head evidence-heading">
+          <div>
+            <span class="eyebrow">Selected Evidence</span>
+            <h2>From System Constraints to Responsible Redesign</h2>
+          </div>
+          <p class="lead">The presentation shows how technical, ethical, and operational concerns were brought together in one fraud-detection lifecycle.</p>
+        </div>
+
+        <article class="activity-context-card">
+          <div class="activity-context-copy">
+            <span class="challenge-label">System Context</span>
+            <h3>Real-time decisions under difficult constraints</h3>
+            <p>The analyzed system scores each card transaction at authorization and decides whether to approve, decline, or send the transaction to human review.</p>
+            <div class="solution-tags"><span>Extreme class imbalance</span><span>Tight latency</span><span>Delayed labels</span></div>
+          </div>
+          <figure class="activity-context-figure">
+            <a class="context-image-link" href="assets/fraud-detection/system.png" target="_blank" rel="noopener">
+              <img src="assets/fraud-detection/system.png" alt="Presentation slide describing the real-time credit card fraud detection system, constraints, and stakeholders">
+            </a>
+            <figcaption>The system must balance detection accuracy, customer friction, latency, and fairness.</figcaption>
+          </figure>
+        </article>
+
+        <article class="scenario-case">
+          <div class="scenario-case-copy">
+            <div class="scenario-kicker"><span>01</span><small>Risk Analysis</small></div>
+            <h3>Accuracy alone does not capture the system's real risks</h3>
+            <p class="scenario-summary">The project identified four major risks that can affect both model quality and customer outcomes.</p>
+            <figure class="scenario-screenshot">
+              <a href="assets/fraud-detection/risks.png" target="_blank" rel="noopener">
+                <img src="assets/fraud-detection/risks.png" alt="Presentation slide listing proxy discrimination, feedback-loop bias, delayed labels, and thin-file penalty as important fraud detection risks">
+              </a>
+              <figcaption>Selected evidence: four important fairness and data-quality risks.</figcaption>
+            </figure>
+            <div class="case-points">
+              <div><strong>Proxy discrimination</strong><span>Variables such as zip code, device, or merchant category may indirectly represent protected or socioeconomic characteristics.</span></div>
+              <div><strong>Feedback-loop bias</strong><span>Past review patterns can be learned and repeated by later model generations.</span></div>
+              <div><strong>Delayed labels</strong><span>Confirmed fraud may arrive weeks later, making ground truth incomplete at decision time.</span></div>
+              <div><strong>Thin-file penalty</strong><span>Customers with limited history can appear riskier simply because less information is available.</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="scenario-case">
+          <div class="scenario-case-copy">
+            <div class="scenario-kicker"><span>02</span><small>System Redesign</small></div>
+            <h3>Build fairness and explainability into the decision process</h3>
+            <p class="scenario-summary">The proposed redesign moves away from relying on a single static score and instead combines several complementary controls.</p>
+            <figure class="scenario-screenshot">
+              <a href="assets/fraud-detection/redesign.png" target="_blank" rel="noopener">
+                <img src="assets/fraud-detection/redesign.png" alt="Presentation slide showing five fraud detection redesign improvements: ensemble decisioning, tiered human review, fairness-aware training, built-in explainability, and continuous monitoring">
+              </a>
+              <figcaption>Selected evidence: the five core improvements in the redesigned system.</figcaption>
+            </figure>
+            <div class="case-points">
+              <div><strong>Ensemble decisioning</strong><span>Use boosted trees, anomaly detection, and a rules engine instead of depending on one score.</span></div>
+              <div><strong>Tiered human review</strong><span>Reserve human review for ambiguous cases between clear approvals and declines.</span></div>
+              <div><strong>Fairness-aware training</strong><span>Test proxy variables for disparate impact and perform recurring audits.</span></div>
+              <div><strong>Built-in explainability</strong><span>Provide reason codes for analysts and clearer explanations for customers.</span></div>
+              <div><strong>Continuous monitoring</strong><span>Track feature, label, and fairness drift as part of one governed system.</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="scenario-case">
+          <div class="scenario-case-copy">
+            <div class="scenario-kicker"><span>03</span><small>Post-Deployment</small></div>
+            <h3>Monitoring closes the ML lifecycle</h3>
+            <p class="scenario-summary">The redesign treats deployment as the start of a continuous feedback loop rather than the end of model development.</p>
+            <figure class="scenario-screenshot">
+              <a href="assets/fraud-detection/monitoring.png" target="_blank" rel="noopener">
+                <img src="assets/fraud-detection/monitoring.png" alt="Presentation slide showing live scoring, drift detection, alerting, human review, and retraining in a continuous monitoring workflow">
+              </a>
+              <figcaption>Selected evidence: the monitoring and post-deployment workflow.</figcaption>
+            </figure>
+            <div class="case-points">
+              <div><strong>Live scoring</strong><span>Transactions continue to be evaluated in real time.</span></div>
+              <div><strong>Drift detection</strong><span>Feature and delayed-label changes are tracked over time.</span></div>
+              <div><strong>Alerting and review</strong><span>Performance or fairness thresholds trigger investigation and human review.</span></div>
+              <div><strong>Retraining</strong><span>New labels and review outcomes feed controlled model updates.</span></div>
+            </div>
+            <p class="case-takeaway"><strong>Key takeaway:</strong> Fairness, explainability, and monitoring are design requirements that should be incorporated from the beginning rather than added after deployment.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="reflection">
+      <div class="wrapper">
+        <div class="section-head">
+          <h2>What I Learned</h2>
+          <p class="lead">This residency project strengthened my understanding of how responsible AI principles connect to practical ML system design.</p>
+        </div>
+        <div class="template-grid">
+          <article class="card">
+            <h3>System-Level Thinking</h3>
+            <p>I learned that a successful ML system cannot be judged by model accuracy alone. In a fraud-detection setting, false positives, latency, delayed labels, fairness, and customer impact all influence whether the system is actually effective.</p>
+          </article>
+          <article class="card">
+            <h3>Responsible Design</h3>
+            <p>The project reinforced the importance of including explainability, human oversight, fairness checks, and monitoring in the architecture from the beginning. These controls help make model behavior more understandable and easier to govern as real-world conditions change.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="relevance">
+      <div class="wrapper">
+        <article class="card relevance-card">
+          <div>
+            <span class="eyebrow">Professional Value</span>
+            <h2>Value Demonstrated</h2>
+            <p>This artifact demonstrates the ability to connect ML concepts with production-system concerns: real-time decisioning, rare-event detection, human review, explainability, fairness, and post-deployment monitoring. It also reflects collaborative analysis and communication through a professional group presentation.</p>
+          </div>
+          <div class="btn-row artifact-page-actions" aria-label="Artifact navigation">
+            <a class="btn secondary" href="artifact-4-data-challenges.html">← Previous: Artifact 4</a>
+            <a class="btn primary" href="index.html#artifacts">Back to All Artifacts</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <p>Professional Portfolio | Anil Gurung | Artifact 5</p>
+    </div>
+  </footer>
+  <script src="assets/theme.js" defer></script>
+</body>
+</html>
